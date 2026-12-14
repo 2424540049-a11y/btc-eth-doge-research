@@ -1,5 +1,5 @@
 self.RESEARCH_RELEASE = {
-  "version": "83b14cdd0d86f4affd8f62cd354038af75b9a667afebb8ecb21f2de9cbd2f79e",
+  "version": "684f5db4eaf35280b910d606000c7bdaf6c1d498653503880e16a92c94f4b0da",
   "files": {
     "app.js": "7be14736c504fc35c4c36463f15ef3335bf6ea2311dd8c8024c29c3967d15f1c",
     "basis.html": "bab9798157358288b1728432e9df6276a698f71ac65087835940aab144a6809e",
@@ -8,6 +8,8 @@ self.RESEARCH_RELEASE = {
     "basis6.pdf": "b2592cf471b61577238a052ed15aa8cd6766016ebe21272ad59a598fa6405054",
     "charts.js": "23e46a666709ab7e51028aea3ae1ad0818095f0bc8bfd37e4b51e40dca5604ea",
     "data/manifest.json": "b1c85a4fe7896d66ce5f538eb695c145b2a115921f9500ae12b42c5ca8942c6f",
+    "followup14.html": "75c0be696519f5fa23e18ff8b59ac55832d3a9f00c6890fce05fa02fe396c361",
+    "followup14.pdf": "7b3986eca980e4bc400a5d6c58b5ddcde766e58a1a154a91b41f412cb9ef6653",
     "icons/app-192.png": "d4c0e74296fc8dc8e8dc12c5a116cf00ffb9418a7949dc63103100d72dbee3f5",
     "icons/app-512.png": "e9bd93a9519b3fc9e663189d5057d54314e580ee5ce2a3a87ca8b427e0199456",
     "icons/app-maskable-512.png": "56cae5bf2d4cda5b757fcde5e09bbb1eb45fbc889e6eaaed65b52f1587862798",
@@ -16,7 +18,7 @@ self.RESEARCH_RELEASE = {
     "icons/favicon.ico": "27cf3deaaccf35c73504ed29a4526c5a508b7ad933543ee2a9065d851d53f6b2",
     "income11.html": "49023cc09431f8a7f90da7cc35bb805225d295e90862071e1dde51d273b81acc",
     "income11.pdf": "38596bd9dd7e7c6a29063a23154c6fc59a060bc68321c8bb114ad5c41ee6b2b1",
-    "index.html": "3e0c9d61c93c09d11d0db7f525861cd2f0543ffa01c17809bb201a85c2fd424d",
+    "index.html": "1f7beadc837dec0d527c55bd05ffe4b86f6a904003952d56eb88b5556c1beaf8",
     "manifest.webmanifest": "aae3747161cf4b5f93f34c8d210cb62e32f9764754cc36efbabb768bb3edce48",
     "online/api.js": "dfdf4e2feaa20fa6454c5bea1b8b091553eb76f2d534223ff2616df47893869e",
     "online/data.js": "b2785c07c6258357b0895fe33fec83b70ef50b5221b2375612be5b6d89fef5d6",
@@ -36,12 +38,13 @@ self.RESEARCH_RELEASE = {
     "reference/forward-2026-11-23.json": "92dfac7442f7d35def9004114b1f6a223e74629080ec1271cad50df93f4c6a48",
     "reference/four_hour_half.json": "801f490ac669c828710aa1a2ff6b9c3e245fa0f519c17b980bc182542a6d7eb0",
     "reference/results-13.json": "b71e09c244f325d478e87918b0df05daa8aeddaeb75985b6e4e09ba21ce34b41",
+    "reference/results-14.json": "d6df6aff797b66b434d2c5fdf06f2aa12b3e95af4bd81bd840c77c78b5215df6",
     "reference/supply-pressure-2026-11-23.json": "b3425a70de79cda833ebc6e9d5bfd17402e5826869d6176897437a32dad22e9f",
     "returns7.html": "d12a9e1c31cca72dabf867dc6d450e2df1b4ebc18385fbbecc8bd43ef9f73185",
     "returns7.pdf": "d526bda287cfd8165cf33b184f85064645165994970a40d009a306db0c23359e",
     "robustness9.html": "44c26f346987d4ee18bbe3d3a461be38cebf8a979c29fba448d90328411d22df",
     "robustness9.pdf": "24d5fd0b8c77867f18121e7e465dee5c726e3a4cc93060a879cb9c1dd3a31941",
-    "strategy13.html": "b3015b0abe9ee139aaf3c5fc6c9d0b592e154cc85a7c4a0a2d0fd31e0f118d0c",
+    "strategy13.html": "3a4bf856a9920195a70dfe49a266f731525a9a3e97bf468278c9092685b4dc15",
     "strategy13.pdf": "c8f85ab0632f2e46acd06e51b9a722a75379beb8741a08409705c8c5cd941a23",
     "style.css": "d422f20ef2759c7d06ccb44f6a004d76e81e79c25353d16b80dfc3a734960614"
   }
